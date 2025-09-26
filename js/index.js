@@ -7,7 +7,6 @@
 
 export { default as Alert } from './src/alert'
 export { default as Button } from './src/button'
-export { default as Carousel } from './src/carousel'
 export { default as Collapse } from './src/collapse'
 export { default as Dropdown } from './src/dropdown'
 export { default as Modal } from './src/modal'
